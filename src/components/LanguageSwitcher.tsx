@@ -95,7 +95,7 @@ export function LanguageSwitcher() {
           className="h-3.5 w-3.5 text-[#050505] dark:text-[#E5C100] sm:h-4 sm:w-4"
           aria-hidden="true"
         />
-        <span>{activeLabel}</span>
+        {/* <span>{activeLabel}</span> */}
         <ChevronDown
           className={`h-3.5 w-3.5 transition-transform duration-200 ${
             isOpen ? "rotate-180" : ""
@@ -126,7 +126,9 @@ export function LanguageSwitcher() {
                   }`}
                 >
                   <span>{option.label}</span>
-                  {isActive && <Check className="h-3.5 w-3.5" aria-hidden="true" />}
+                  {isActive && (
+                    <Check className="h-3.5 w-3.5" aria-hidden="true" />
+                  )}
                 </button>
               </li>
             );

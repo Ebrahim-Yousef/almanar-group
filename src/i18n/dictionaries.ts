@@ -122,7 +122,8 @@ const dictionaries: Record<Locale, Dictionary> = {
       homeAriaLabel: "العودة إلى الصفحة الرئيسية - المنار جروب",
     },
     header: {
-      contactButton: "تواصل معنا",
+      // contactButton: "تواصل معنا",
+      contactButton: "",
       contactMenuAriaLabel: "قائمة أرقام التواصل",
       contactMenuHeading: "قنوات التواصل المباشر",
       closeMenuAriaLabel: "إغلاق قائمة التواصل",
@@ -235,7 +236,8 @@ const dictionaries: Record<Locale, Dictionary> = {
       homeAriaLabel: "Back to homepage - Almanar Group",
     },
     header: {
-      contactButton: "Contact Us",
+      // contactButton: "Contact Us",
+      contactButton: "",
       contactMenuAriaLabel: "Contact numbers menu",
       contactMenuHeading: "Direct Contact Channels",
       closeMenuAriaLabel: "Close contact menu",
