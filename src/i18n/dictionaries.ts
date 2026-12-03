@@ -163,8 +163,9 @@ const dictionaries: Record<Locale, Dictionary> = {
       furnishedRent: "إيجار مفروش",
     },
     demoProperties: {
-      demoBadgeShort: "نماذج عرض تجريبية",
-      demoBadgeCode: "DEMO",
+      // demoBadgeShort: "نماذج عرض تجريبية",
+      demoBadgeShort: "",
+      demoBadgeCode: "",
       cardDemoTag: "نموذج تجريبي",
       heading: "عينات عقارية استرشادية",
       disclaimer:

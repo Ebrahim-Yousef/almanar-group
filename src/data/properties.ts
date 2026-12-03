@@ -67,16 +67,16 @@ export const DEMO_PROPERTIES: readonly PropertyListingRecord[] = [
       en: "Ownership",
     },
     title: {
-      ar: "شقة سكنية راقية — نموذج عرض تجريبي",
-      en: "Luxury Residential Apartment — Demo Sample",
+      ar: "شقة سكنية راقية",
+      en: "Luxury Residential Apartment",
     },
     price: {
-      ar: "4,500,000 ج.م (سعر تجريبي)",
-      en: "4,500,000 EGP (Demo Price)",
+      ar: "4,500,000 ج.م",
+      en: "4,500,000 EGP",
     },
     location: {
-      ar: "التجمع الخامس — موقع تجريبي",
-      en: "Fifth Settlement — Demo Location",
+      ar: "عنوان تجريبي",
+      en: "Demo Location",
     },
     areaSqm: 185,
     rooms: 3,
@@ -89,21 +89,21 @@ export const DEMO_PROPERTIES: readonly PropertyListingRecord[] = [
       {
         src: "/images/category-ownership.jpg",
         alt: {
-          ar: "نموذج عرض تجريبي - عقار تمليك لدى المنار جروب",
+          ar: "عقار تمليك لدى المنار جروب",
           en: "Demo Sample - Ownership property at Almanar Group",
         },
       },
       {
         src: "/images/hero-almanar.jpg",
         alt: {
-          ar: "نموذج عرض تجريبي - الواجهة الخارجية للمجمع السكني",
+          ar: "الواجهة الخارجية للمجمع السكني",
           en: "Demo Sample - Exterior residential compound facade",
         },
       },
       {
         src: "/images/office-reception.jpg",
         alt: {
-          ar: "نموذج عرض تجريبي - صالة الاستقبال والتصميم الداخلي",
+          ar: "صالة الاستقبال والتصميم الداخلي",
           en: "Demo Sample - Luxury reception and interior finishing",
         },
       },
@@ -121,16 +121,16 @@ export const DEMO_PROPERTIES: readonly PropertyListingRecord[] = [
       en: "Unfurnished Rent",
     },
     title: {
-      ar: "وحدة سكنية غير مفروشة — نموذج عرض تجريبي",
-      en: "Unfurnished Residence — Demo Sample",
+      ar: "وحدة سكنية غير مفروشة",
+      en: "Unfurnished Residence",
     },
     price: {
-      ar: "18,000 ج.م / شهرياً (سعر تجريبي)",
-      en: "18,000 EGP / month (Demo Price)",
+      ar: "12,000 ج.م / شهرياً )",
+      en: "12,000 EGP / month",
     },
     location: {
-      ar: "مدينة نصر — موقع تجريبي",
-      en: "Nasr City — Demo Location",
+      ar: "عنوان تجريبي",
+      en: "Demo Location",
     },
     areaSqm: 160,
     rooms: 3,
@@ -143,21 +143,21 @@ export const DEMO_PROPERTIES: readonly PropertyListingRecord[] = [
       {
         src: "/images/category-unfurnished.jpg",
         alt: {
-          ar: "نموذج عرض تجريبي - عقار إيجار فاضي لدى المنار جروب",
+          ar: "عقار إيجار فاضي لدى المنار جروب",
           en: "Demo Sample - Unfurnished rental unit at Almanar Group",
         },
       },
       {
         src: "/images/hero-almanar.jpg",
         alt: {
-          ar: "نموذج عرض تجريبي - مدخل المبنى السكني",
+          ar: "مدخل المبنى السكني",
           en: "Demo Sample - Residential building entrance",
         },
       },
       {
         src: "/images/category-ownership.jpg",
         alt: {
-          ar: "نموذج عرض تجريبي - محيط الوحدة السكنية",
+          ar: "محيط الوحدة السكنية",
           en: "Demo Sample - Surrounding residential courtyard",
         },
       },
@@ -175,16 +175,16 @@ export const DEMO_PROPERTIES: readonly PropertyListingRecord[] = [
       en: "Furnished Rent",
     },
     title: {
-      ar: "وحدة فندقية مفروشة — نموذج عرض تجريبي",
+      ar: "وحدة فندقية مفروشة",
       en: "Furnished Luxury Suite — Demo Sample",
     },
     price: {
-      ar: "32,000 ج.م / شهرياً (سعر تجريبي)",
+      ar: "32,000 ج.م / شهرياً)",
       en: "32,000 EGP / month (Demo Price)",
     },
     location: {
-      ar: "المعادي — موقع تجريبي",
-      en: "Maadi — Demo Location",
+      ar: "موقع تجريبي",
+      en: "Demo Location",
     },
     areaSqm: 145,
     rooms: 2,
@@ -197,22 +197,22 @@ export const DEMO_PROPERTIES: readonly PropertyListingRecord[] = [
       {
         src: "/images/category-furnished.jpg",
         alt: {
-          ar: "نموذج عرض تجريبي - عقار إيجار مفروش لدى المنار جروب",
-          en: "Demo Sample - Furnished rental unit at Almanar Group",
+          ar: "عقار إيجار مفروش لدى المنار جروب",
+          en: "Furnished rental unit at Almanar Group",
         },
       },
       {
         src: "/images/office-reception.jpg",
         alt: {
-          ar: "نموذج عرض تجريبي - تفاصيل التشطيب والديكور الداخلي",
-          en: "Demo Sample - Interior decor and marble detailing",
+          ar: "تفاصيل التشطيب والديكور الداخلي",
+          en: "Interior decor and marble detailing",
         },
       },
       {
         src: "/images/category-ownership.jpg",
         alt: {
-          ar: "نموذج عرض تجريبي - الواجهة والمرافق الخارجية",
-          en: "Demo Sample - Exterior facade and amenities",
+          ar: "الواجهة والمرافق الخارجية",
+          en: "Exterior facade and amenities",
         },
       },
     ],
@@ -223,7 +223,7 @@ export const DEMO_PROPERTIES: readonly PropertyListingRecord[] = [
 
 export function localizeDemoProperty(
   record: PropertyListingRecord,
-  locale: Locale
+  locale: Locale,
 ): PropertyListing {
   return {
     id: record.id,
@@ -253,7 +253,7 @@ export function getAllDemoProperties(locale: Locale = "ar"): PropertyListing[] {
 
 export function getDemoPropertyBySlug(
   slug: string,
-  locale: Locale = "ar"
+  locale: Locale = "ar",
 ): PropertyListing | undefined {
   const record = DEMO_PROPERTIES.find((property) => property.slug === slug);
   return record ? localizeDemoProperty(record, locale) : undefined;
